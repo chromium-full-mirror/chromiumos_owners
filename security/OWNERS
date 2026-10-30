@@ -1,7 +1,6 @@
 # Top level owners for security
 aashay@google.com
 jadmanski@google.com
-jorgelo@chromium.org
 
 # Allow self-servicing
 per-file OWNERS.cryptohome = file:OWNERS.cryptohome
