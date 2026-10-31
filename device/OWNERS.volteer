@@ -2,13 +2,9 @@
 
 alevkoy@google.com
 bmbm@google.com
-johnylin@chromium.org
-isaaclee@google.com
+johnylin@google.com
 keithshort@google.com
-levinale@google.com
-nvaccaro@google.com
 yueherngl@google.com
-zhuohao@google.com
 
 # Allow SIE maintenance
 include /sie/OWNERS.chromeos_sie

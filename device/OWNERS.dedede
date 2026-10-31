@@ -2,11 +2,9 @@
 
 bmbm@google.com
 henrysun@google.com
-shouchieh@google.com
 marcochen@google.com
 moragues@google.com
 yulunchen@google.com
-zhuohao@google.com
 
 # Allow SIE maintenance
 include /sie/OWNERS.chromeos_sie

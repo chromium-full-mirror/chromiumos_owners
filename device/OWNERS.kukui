@@ -1,9 +1,7 @@
 # Kukui baseboard team
 
-shouchieh@google.com
 hungte@google.com
 shawnku@google.com
-kerker@google.com
 
 # Allow SIE maintenance
 include /sie/OWNERS.chromeos_sie

@@ -2,20 +2,15 @@
 
 bmbm@google.com
 caveh@google.com
-johnylin@chromium.org
+johnylin@google.com
 cychiang@google.com
 derekhuang@google.com
-isaaclee@google.com
 kennypan@google.com
-levinale@google.com
 norvez@google.com
-nvaccaro@google.com
 oferfried@google.com
-pmalani@google.com
 rickytlchang@google.com
 subratabanik@google.com
 yueherngl@google.com
-zhuohao@google.com
 
 # Allow SIE maintenance
 include /sie/OWNERS.chromeos_sie
