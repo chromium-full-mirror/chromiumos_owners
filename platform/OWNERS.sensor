@@ -1,6 +1,7 @@
 # For iioservice and dependencies to support MEMS sensors
-# (proxmity, accelerometer, gyroscope...).
-chenghaoyang@google.com
-ejcaruso@google.com
-gwendal@google.com
-sgsatyam@google.com
+# (proximity, accelerometer, gyroscope...).
+asemjonovs@google.com
+nogasmith@google.com
+scollyer@chromium.org
+scollyer@google.com
+waihong@google.com
